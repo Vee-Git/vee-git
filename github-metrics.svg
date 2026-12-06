@@ -30,20 +30,20 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2479 Commits
+                            2491 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="416.015390788139" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="416.015390788139" y="0" width="15.976514166329679" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="431.9919049544686" y="0" width="14.065911991489527" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="446.05781694595817" y="0" width="7.071780031835394" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="453.1295969777936" y="0" width="5.725396325415152" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="458.85499330320874" y="0" width="0.7397127873217936" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="459.59470609053056" y="0" width="0.2075453144284169" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="459.802251404959" y="0" width="0.19774859504106157" height="8" fill="#878787"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="416.2008567271619" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="416.2008567271619" y="0" width="15.909147438393118" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="432.110004165555" y="0" width="14.00660152761454" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="446.11660569316956" y="0" width="7.041961094082634" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="453.1585667872522" y="0" width="5.701254562539486" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="458.8598213497916" y="0" width="0.7365937070533503" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="459.596415056845" y="0" width="0.20667017679914146" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="459.8030852336441" y="0" width="0.19691476635582533" height="8" fill="#878787"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -306,7 +306,7 @@
             </div>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 5 Dec 2026, 20:04:44 (timezone Europe/Amsterdam) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 6 Dec 2026, 02:28:54 (timezone Europe/Amsterdam) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
